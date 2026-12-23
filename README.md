@@ -1,6 +1,6 @@
-# M Player (Build 1)
+# M Player
 
-**M Player** (`com.mady.mplayer`) is an all-codec Android video player built in **Pure Java + C/JNI (Zero Kotlin)**, inspired by MX Player's gesture HUD and powered by `aos-AVP` / `LibVLC` / `FFmpeg`.
+**M Player** (`com.mady.mplayer`) is an all-codec Android video player built in **Pure Java + C/JNI (Zero Kotlin)**, inspired by Nova player's gesture HUD and powered by `aos-AVP` / `LibVLC` / `FFmpeg`.
 
 ## Features
 - **All-Codec Playback:** MKV, MP4, AVI, TS, FLV, WebM, MOV, WMV, H.264, H.265/HEVC, AV1 (`dav1d`), VP8/VP9, AC3, EAC3, DTS, TrueHD, AAC, FLAC, Opus, and ASS/SSA/SRT subtitles.
