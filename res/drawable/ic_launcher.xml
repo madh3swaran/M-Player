@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gradient Round Disc Background -->
+    <path android:pathData="M54,2 A52,52 0 1,0 54,106 A52,52 0 1,0 54,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="12"
+                android:startY="12"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0.0" android:color="#00D2FF" />
+                <item android:offset="0.5" android:color="#2563EB" />
+                <item android:offset="1.0" android:color="#7C3AED" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Frosted Dark Inner Disc -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,15 A39,39 0 1,0 54,93 A39,39 0 1,0 54,15 Z" />
+
+    <!-- Latest Android Head Symbol -->
+    <path
+        android:strokeColor="#3DDC84"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,36 L36,27 M66,36 L72,27" />
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M34,49 C34,37 43,31 54,31 C65,31 74,37 74,49 L34,49 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M45,40.5 A2.3,2.3 0 1,0 45,45.1 A2.3,2.3 0 1,0 45,40.5 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M63,40.5 A2.3,2.3 0 1,0 63,45.1 A2.3,2.3 0 1,0 63,40.5 Z" />
+
+    <!-- Smooth Rounded-Corner Video Player Frame -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.2"
+        android:pathData="M36,53 L72,53 Q78,53 78,59 L78,76 Q78,82 72,82 L36,82 Q30,82 30,76 L30,59 Q30,53 36,53 Z" />
+
+    <!-- Smooth Play Button Inside Rounded Video Player -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,59 L66,67.5 L48,76 Z" />
+</vector>
