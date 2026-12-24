@@ -23,19 +23,19 @@
   </tr>
   <tr>
     <td>🌐 <b>Stream &amp; Download</b></td>
-    <td>Built-in multi-tier streaming &amp; video downloading for YouTube, Vimeo, Dailymotion, TikTok, X/Twitter, Reddit, HLS (<code>.m3u8</code>), DASH (<code>.mpd</code>), IPTV (<code>.m3u</code>), SmoothStreaming &amp; RTSP/RTMP.</td>
+    <td>Built-in multi-tier streaming &amp; video downloading for YouTube, Vimeo, Dailymotion, TikTok, X/Twitter, Reddit, HLS (<code>.m3u8</code>), DASH (<code>.mpd</code>), IPTV (<code>.m3u</code>), SmoothStreaming &amp; RTSP/RTMP with custom headers &amp; buffer profiles.</td>
   </tr>
   <tr>
-    <td>🗂️ <b>Grid / List &amp; File Manager</b></td>
-    <td>Switch between <b>List</b> &amp; <b>Grid</b> views, resize folders (<b>Small / Medium / Large</b>), and long-press videos or folders to <b>Move, Copy, Delete,</b> or inspect full <b>Media Info</b>.</td>
+    <td>🗂️ <b>Grid / List &amp; Docked File Bar</b></td>
+    <td>Icon-based <b>List / Grid</b> switcher, <b>S / M / L</b> folder sizing, and a docked bottom action bar on long-press for <b>Play, Move, Copy, Rename, Share, Delete</b> (Scoped Storage ready), &amp; <b>Info</b>.</td>
   </tr>
   <tr>
-    <td>🎛️ <b>Pro Codec &amp; Audio Controls</b></td>
-    <td>Configure <b>Hardware Acceleration</b>, <b>Deinterlacing</b>, <b>Frame Skip</b>, <b>Subtitle Encoding</b>, <b>OpenSL ES / AudioTrack</b>, <b>SPDIF Passthrough</b>, and up to <b>200% Volume Boost</b>.</td>
+    <td>🎛️ <b>Pro Video, Codec &amp; Audio</b></td>
+    <td>Configure <b>Aspect Ratio, Speed, Enhance, Resume Position, Seek Step, Orientation, Hardware Acceleration, Deinterlacing, Frame Skip, Subtitle Encoding, Equalizer Presets, OpenSL ES / AudioTrack, SPDIF, Audio Sync</b> &amp; up to <b>200% Volume Boost</b>.</td>
   </tr>
   <tr>
     <td>🎨 <b>Expressive Material 3 Themes</b></td>
-    <td>Switch themes, create your own custom theme with corner &amp; outline controls, edit it, or delete it anytime.</td>
+    <td>Switch themes, create custom themes with corner &amp; outline controls, edit them, or delete them anytime.</td>
   </tr>
   <tr>
     <td>🔄 <b>Auto GitHub Updater</b></td>
@@ -47,7 +47,7 @@
 
 ## 🎮 Player Features
 - **3-Dot Player Menu** & always-accessible **Bottom Rotation Lock** icon.
-- **Gestures & HUD:** Vertical One-UI style brightness & volume sliders, smooth animated seekbar, double-tap / skip controls, playback speed (`0.25x` – `4.0x`), and **Video Enhance** presets (*Vivid HDR*, *Cinema Crisp*, *Bright Boost*).
+- **Gestures & HUD:** Vertical One-UI style brightness & volume sliders, smooth animated seekbar, configurable double-tap seek (`5s`–`30s`), playback speed (`0.25x` – `4.0x`), and **Video Enhance** presets (*Vivid HDR*, *Cinema Crisp*, *Bright Boost*).
 - **Tracks & Sync:** Audio track switcher, subtitle chooser, audio sync delay correction (`ms`), and built-in **Screenshot** capture.
 - **Detailed Video Info:** Displays **Dimensions**, **File Size**, **Source Folder**, **Duration**, **Decoder Mode**, and **Path**.
 
