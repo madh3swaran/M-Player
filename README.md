@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="screenshots/01_folders_home.jpg" width="120" style="border-radius: 20px;" alt="M Player" />
 
 # 🎬 M Player
 
