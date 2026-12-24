@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="screenshots/01_folders_home.jpg" width="120" style="border-radius: 20px;" alt="M Player" />
 
 # 🎬 M Player
 
@@ -18,42 +19,41 @@
 ## 📸 Interface Showcase
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/01_folders_home.jpg" width="240" alt="Folder Browser" /><br/>
-      <b>Smart Folder Browser</b><br/>
-      <sub>Grid / List • S/M/L Cards • Instant Search</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/02_settings_hub.jpg" width="240" alt="Settings Hub" /><br/>
-      <b>Expressive Settings Hub</b><br/>
-      <sub>Themes • Codec • Audio • Dev Profile</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/03_stream_download.jpg" width="240" alt="Stream & Download" /><br/>
-      <b>Stream &amp; Download Hub</b><br/>
-      <sub>YouTube • Social • HLS/DASH • IPTV</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/04_player_portrait.jpg" width="240" alt="Portrait Player" /><br/>
-      <b>Portrait Auto-Fit Player</b><br/>
-      <sub>HW/SW Toggle • Speed • Bottom Lock/Rotate</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/05_player_tools_expanded.jpg" width="240" alt="Expanded Tools" /><br/>
-      <b>Expandable Pro Toolbar</b><br/>
-      <sub>Audio • Subtitles • Screenshot • Enhance</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/06_player_landscape.jpg" width="240" alt="Landscape Player" /><br/>
-      <b>Landscape Fullscreen</b><br/>
-      <sub>One-Row Auto-Expanded HUD • 4K60 Ready</sub>
-    </td>
-  </tr>
-</table>
+
+### 1. Smart Folder Browser
+<sub>Grid / List Switcher • S/M/L Cards • Instant Search • Long-Press Docked Actions</sub><br/><br/>
+<img src="screenshots/01_folders_home.jpg" width="320" alt="Smart Folder Browser" />
+
+<br/><br/>
+
+### 2. Expressive Settings Hub
+<sub>Material 3 Themes • Codec &amp; HW/SW Acceleration • Audio Pro • Developer Profile</sub><br/><br/>
+<img src="screenshots/02_settings_hub.jpg" width="320" alt="Expressive Settings Hub" />
+
+<br/><br/>
+
+### 3. Stream &amp; Download Hub
+<sub>YouTube • Social Platforms • HLS (.m3u8) / DASH (.mpd) • IPTV (.m3u)</sub><br/><br/>
+<img src="screenshots/03_stream_download.jpg" width="320" alt="Stream and Download Hub" />
+
+<br/><br/>
+
+### 4. Portrait Auto-Fit Player
+<sub>Instant HW/SW Toggle • Speed Control • Bottom Lock &amp; Rotate • Seek Pop Preview</sub><br/><br/>
+<img src="screenshots/04_player_portrait.jpg" width="320" alt="Portrait Auto-Fit Player" />
+
+<br/><br/>
+
+### 5. Expandable Pro Toolbar
+<sub>Audio Track • Subtitles • Inbuilt Screenshot • Aspect Fit • Video Enhance</sub><br/><br/>
+<img src="screenshots/05_player_tools_expanded.jpg" width="320" alt="Expandable Pro Toolbar" />
+
+<br/><br/>
+
+### 6. Landscape Fullscreen Player
+<sub>One-Row Auto-Expanded HUD • 4K 60fps Ready • Smooth Scrubbing</sub><br/><br/>
+<img src="screenshots/06_player_landscape.jpg" width="680" alt="Landscape Fullscreen Player" />
+
 </div>
 
 ---
