@@ -1,26 +1,63 @@
-# M Player
+<div align="center">
 
-**M Player** (`com.mady.mplayer`) is an all-codec Android video player built in **Pure Java + C/JNI (Zero Kotlin)**, inspired by Nova player's gesture HUD and powered by `aos-AVP` / `LibVLC` / `FFmpeg`.
+# 🎬 M Player
 
-## Features
-- **All-Codec Playback:** MKV, MP4, AVI, TS, FLV, WebM, MOV, WMV, H.264, H.265/HEVC, AV1 (`dav1d`), VP8/VP9, AC3, EAC3, DTS, TrueHD, AAC, FLAC, Opus, and ASS/SSA/SRT subtitles.
-- **HW / SW Decoder Toggle:** Switch hardware (`MediaCodec`) and software (`FFmpeg`/`dav1d`) decoding live from the top player bar.
-- **MX Gestures & One UI Sliders:** Swipe left for Brightness, right for Volume (One UI vertical capsules), horizontal swipe to seek, double-tap ±10s skip.
-- **Video Enhance & Audio Correction:** Real-time LibVLC contrast/saturation/brightness filters (`Vivid HDR`, `Cinema Crisp`, `Bright Boost`) and Audio Sync delay (`-500ms` to `+500ms`).
-- **Inbuilt Screenshot:** Captures live video frames via `PixelCopy` to `Pictures/MPlayer/`.
-- **Themes & Custom Theme Creator:** `Classic`, `Cartoon / Anime`, `Christmas`, plus a built-in Custom Theme Creator & Editor.
-- **Folder-Wise Browser:** Fast folder-grouped video browser with search and smooth transitions.
+### *Universal All-Codec Video Player & Network Stream Hub for Android*
 
-## Building from Source (Android / Termux / Linux)
-Prerequisites: `clang` (NDK), `aapt2`, `javac` (JDK 8+), `d8`, `apksigner`, `python3`, and `libvlc-all-3.6.0.aar` (`classes.jar` + `arm64-v8a` `.so` libs).
+[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/madh3swaran/M-Player/releases)
+[![Language](https://img.shields.io/badge/Pure%20Java%20%2B%20C%2FJNI-Zero%20Kotlin-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/madh3swaran/M-Player)
+[![Engine](https://img.shields.io/badge/Engine-LibVLC%20%2B%20Native-FF8800?style=for-the-badge&logo=vlcmediaplayer&logoColor=white)](https://www.videolan.org/)
+[![Release](https://img.shields.io/badge/Build-5-4F8BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madh3swaran/M-Player/releases)
+[![Telegram](https://img.shields.io/badge/Telegram-Updates%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+P4u9eSIGmFoxZTk1)
 
-```bash
-bash build_apk.sh
-```
+</div>
 
-## Developer
-- **Mady** — [GitHub](https://github.com/madh3swaran) | [Telegram](https://t.me/madh3swaran)
+---
 
-## Credits & Licenses
-- Special thanks to **Nova Video Player (`aos-AVP` 6.6.16)** (Apache License 2.0, see `assets/LICENSE.txt`).
-- Powered by **LibVLC Android** (`LGPL-2.1+`), **FFmpeg**, **dav1d** (`BSD-2-Clause`), and **libass** (`ISC`).
+## ✨ Highlights
+
+<table>
+  <tr>
+    <td>🎥 <b>All-Codec Playback</b></td>
+    <td>Play MKV, MP4, HEVC (H.265), AV1, VP9, FLV, AVI, TS, MOV &amp; more with Hardware or Software decoding.</td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Stream &amp; Download</b></td>
+    <td>Built-in multi-tier streaming &amp; video downloading for YouTube, Vimeo, Dailymotion, TikTok, X/Twitter, Reddit, HLS (<code>.m3u8</code>), DASH (<code>.mpd</code>), IPTV (<code>.m3u</code>), SmoothStreaming &amp; RTSP/RTMP.</td>
+  </tr>
+  <tr>
+    <td>🗂️ <b>Grid / List &amp; File Manager</b></td>
+    <td>Switch between <b>List</b> &amp; <b>Grid</b> views, resize folders (<b>Small / Medium / Large</b>), and long-press videos or folders to <b>Move, Copy, Delete,</b> or inspect full <b>Media Info</b>.</td>
+  </tr>
+  <tr>
+    <td>🎛️ <b>Pro Codec &amp; Audio Controls</b></td>
+    <td>Configure <b>Hardware Acceleration</b>, <b>Deinterlacing</b>, <b>Frame Skip</b>, <b>Subtitle Encoding</b>, <b>OpenSL ES / AudioTrack</b>, <b>SPDIF Passthrough</b>, and up to <b>200% Volume Boost</b>.</td>
+  </tr>
+  <tr>
+    <td>🎨 <b>Expressive Material 3 Themes</b></td>
+    <td>Switch themes, create your own custom theme with corner &amp; outline controls, edit it, or delete it anytime.</td>
+  </tr>
+  <tr>
+    <td>🔄 <b>Auto GitHub Updater</b></td>
+    <td>Automatic release check on launch with in-app APK downloader &amp; installer, plus Telegram release alerts.</td>
+  </tr>
+</table>
+
+---
+
+## 🎮 Player Features
+- **3-Dot Player Menu** & always-accessible **Bottom Rotation Lock** icon.
+- **Gestures & HUD:** Vertical One-UI style brightness & volume sliders, smooth animated seekbar, double-tap / skip controls, playback speed (`0.25x` – `4.0x`), and **Video Enhance** presets (*Vivid HDR*, *Cinema Crisp*, *Bright Boost*).
+- **Tracks & Sync:** Audio track switcher, subtitle chooser, audio sync delay correction (`ms`), and built-in **Screenshot** capture.
+- **Detailed Video Info:** Displays **Dimensions**, **File Size**, **Source Folder**, **Duration**, **Decoder Mode**, and **Path**.
+
+---
+
+## 📥 Download & Updates
+- **GitHub Releases:** [github.com/madh3swaran/M-Player/releases](https://github.com/madh3swaran/M-Player/releases)
+- **Telegram Updates Channel:** [Join Telegram](https://t.me/+P4u9eSIGmFoxZTk1)
+
+---
+
+## 👨‍💻 Developer
+- **Mady** — [@madh3swaran](https://github.com/madh3swaran)
