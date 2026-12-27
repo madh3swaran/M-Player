@@ -1,141 +1,103 @@
 <div align="center">
 
+<!-- Hi-Tech Animated Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1221,55:172554,100:38BDF8&height=210&section=header&text=M%20Player&fontSize=52&fontColor=FFFFFF&animation=fadeIn&desc=All-Codec%20Video%20Studio%20%E2%80%A2%20Pure%20Java%20%2B%20C%2FJNI&descAlignY=72&descSize=15" width="100%" alt="M Player Header" />
 
-# 🎬 M Player
+<!-- Animated Typing Telemetry -->
+<a href="https://github.com/madh3swaran/M-Player/releases">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=640&height=36&lines=4K+60fps+All-Codec+Engine+%E2%80%A2+Auto+HW%2FSW+Fallback;Floating+Capsule+HUD+%E2%80%A2+Zero-Freeze+Seek+%26+Pop+Preview;YouTube+%E2%80%A2+HLS+(.m3u8)+%E2%80%A2+DASH+(.mpd)+%E2%80%A2+IPTV+(.m3u)" alt="M Player Capabilities" />
+</a>
 
-### *Next-Gen Pure Java + C/JNI All-Codec Video Player & Network Stream Hub for Android*
+<br/>
 
-[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20(ARM64)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/madh3swaran/M-Player/releases)
-[![Language](https://img.shields.io/badge/Pure%20Java%20%2B%20C%2FJNI-Zero%20Kotlin-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/madh3swaran/M-Player)
-[![Engine](https://img.shields.io/badge/Engine-LibVLC%20%2B%20MediaCodec-FF8800?style=for-the-badge&logo=vlcmediaplayer&logoColor=white)](https://www.videolan.org/)
-[![Release](https://img.shields.io/badge/Build-5-4F8BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madh3swaran/M-Player/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-Updates%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+P4u9eSIGmFoxZTk1)
+<!-- Live Stars, Downloads & Release Telemetry -->
+[![GitHub Stars](https://img.shields.io/github/stars/madh3swaran/M-Player?style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A)](https://github.com/madh3swaran/M-Player/stargazers)
+[![Total Downloads](https://img.shields.io/github/downloads/madh3swaran/M-Player/total?style=for-the-badge&logo=android&color=22C55E&labelColor=0F172A)](https://github.com/madh3swaran/M-Player/releases)
+[![Latest Release](https://img.shields.io/github/v/release/madh3swaran/M-Player?style=for-the-badge&label=Latest&color=6366F1&labelColor=0F172A)](https://github.com/madh3swaran/M-Player/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-7.0%2B%20ARM64-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0F172A)](https://github.com/madh3swaran/M-Player/releases)
+[![Engine](https://img.shields.io/badge/LibVLC%20%2B%20JNI-Zero%20Kotlin-F59E0B?style=for-the-badge&logo=vlcmediaplayer&logoColor=white&labelColor=0F172A)](https://github.com/madh3swaran/M-Player)
+
+<br/>
+
+**[⬇️ Download Latest APK](https://github.com/madh3swaran/M-Player/releases/latest) &nbsp;•&nbsp; [📢 Telegram Updates](https://t.me/+P4u9eSIGmFoxZTk1) &nbsp;•&nbsp; [⭐ Star on GitHub](https://github.com/madh3swaran/M-Player)**
 
 </div>
 
 ---
 
-## 📸 Interface Showcase
+### ⚡ Why M Player?
+
+M Player is engineered from the ground up in **pure Java + C/JNI** (zero Kotlin, zero Gradle bloat) with a custom **floating capsule UI** designed to feel distinct, fast, and fluid across **phones, tablets, and landscape displays**.
+
+- **🎬 Universal All-Codec Engine** — Plays **4K 60fps**, **HEVC (H.265)**, **AV1**, **VP9**, **MKV**, **MP4**, **TS**, **FLV**, **AVI**, **MOV**, **WMV**, and **WebM** with automatic **HW → SW fallback** so exotic profiles never stall.
+- **⏩ Flawless Seek & Replay** — Direct `MediaStore` path + `FileDescriptor` fallback, instant timeline scrubbing with **live thumbnail pop preview**, smooth `0.25x–4.0x` speed, and seamless replay after end-of-file.
+- **🛸 Signature Floating Capsule UI** — Glassmorphic floating header, pill-shaped bottom view/action docks, and a compact cockpit player HUD instead of generic flat bars.
+- **🌐 Stream & Download Hub** — Stream or download from **YouTube, TikTok, X/Twitter, Reddit, Vimeo**, **HLS (`.m3u8`)**, **DASH (`.mpd`)**, **IPTV (`.m3u`)**, and **RTSP/RTMP** with custom `User-Agent`, `Referer`, and buffer profiles.
+- **🎛️ Pro Audio & Video Controls** — **OpenSL ES / AudioTrack**, 5-band Equalizer presets, **SPDIF** passthrough, **200% Volume Boost**, Audio Sync, **Vivid HDR / Cinema Crisp / Bright Boost** video enhance, and Material 3 custom themes.
+- **⬇️ Bottom-Sheet In-App Updater** — Checks GitHub Releases, displays **exact APK download size**, and downloads/installs directly from a sleek bottom sheet.
+
+---
+
+### 📸 Visual Tour *(Mobile • Tablet • Landscape)*
 
 <div align="center">
 
-### 1. Smart Folder Browser
-<sub>Grid / List Switcher • S/M/L Cards • Instant Search • Long-Press Docked Actions</sub><br/><br/>
-<img src="screenshots/01_folders_home.jpg" width="320" alt="Smart Folder Browser" />
+<img src="screenshots/01_folders_home.jpg" width="240" alt="Smart Folder Browser" />
+<img src="screenshots/04_player_portrait.jpg" width="240" alt="Portrait Player HUD" />
+<img src="screenshots/03_stream_download.jpg" width="240" alt="Stream and Download Hub" />
 
-<br/><br/>
+<br/>
 
-### 2. Expressive Settings Hub
-<sub>Material 3 Themes • Codec &amp; HW/SW Acceleration • Audio Pro • Developer Profile</sub><br/><br/>
-<img src="screenshots/02_settings_hub.jpg" width="320" alt="Expressive Settings Hub" />
+<img src="screenshots/05_player_tools_expanded.jpg" width="240" alt="Expandable Pro Toolbar" />
+<img src="screenshots/02_settings_hub.jpg" width="240" alt="Settings and Dev Hub" />
 
-<br/><br/>
+<br/>
 
-### 3. Stream &amp; Download Hub
-<sub>YouTube • Social Platforms • HLS (.m3u8) / DASH (.mpd) • IPTV (.m3u)</sub><br/><br/>
-<img src="screenshots/03_stream_download.jpg" width="320" alt="Stream and Download Hub" />
-
-<br/><br/>
-
-### 4. Portrait Auto-Fit Player
-<sub>Instant HW/SW Toggle • Speed Control • Bottom Lock &amp; Rotate • Seek Pop Preview</sub><br/><br/>
-<img src="screenshots/04_player_portrait.jpg" width="320" alt="Portrait Auto-Fit Player" />
-
-<br/><br/>
-
-### 5. Expandable Pro Toolbar
-<sub>Audio Track • Subtitles • Inbuilt Screenshot • Aspect Fit • Video Enhance</sub><br/><br/>
-<img src="screenshots/05_player_tools_expanded.jpg" width="320" alt="Expandable Pro Toolbar" />
-
-<br/><br/>
-
-### 6. Landscape Fullscreen Player
-<sub>One-Row Auto-Expanded HUD • 4K 60fps Ready • Smooth Scrubbing</sub><br/><br/>
-<img src="screenshots/06_player_landscape.jpg" width="680" alt="Landscape Fullscreen Player" />
+<img src="screenshots/06_player_landscape.jpg" width="640" alt="Landscape Fullscreen Player" />
 
 </div>
 
 ---
 
-## ⚡ Core Architecture & Capabilities
-
-<table>
-  <tr>
-    <td>🎥 <b>Universal All-Codec Engine</b></td>
-    <td>Powered by <b>LibVLC</b> + custom <b>C/JNI</b> native layer (<code>libavpnative.so</code>). Plays <b>4K 60fps</b>, HEVC (H.265), AV1, VP9, MKV, MP4, FLV, AVI, TS, MOV &amp; more with instant <b>HW / SW</b> switching and full-viewport SW surface scaling.</td>
-  </tr>
-  <tr>
-    <td>⏩ <b>Zero-Freeze Seek &amp; Pop Preview</b></td>
-    <td>Direct <code>MediaStore</code> file-path resolution for random-access seeking, smooth <code>1.5x</code>–<code>4.0x</code> playback, 10s skip without stalls, and a live <b>thumbnail pop preview</b> while scrubbing or skipping.</td>
-  </tr>
-  <tr>
-    <td>🌐 <b>Multi-Tier Stream &amp; Download</b></td>
-    <td>Stream or download from <b>YouTube, TikTok, X/Twitter, Reddit, Vimeo, Dailymotion</b>, <b>HLS (<code>.m3u8</code>)</b>, <b>DASH (<code>.mpd</code>)</b>, <b>IPTV (<code>.m3u</code>)</b> &amp; <b>RTSP/RTMP</b> with custom <code>User-Agent</code>, <code>Referer</code>, and buffer profiles.</td>
-  </tr>
-  <tr>
-    <td>🗂️ <b>Media Library &amp; File Actions</b></td>
-    <td>Icon-based <b>List / Grid</b> switcher, <b>S / M / L</b> folder sizing, and a docked bottom action bar on long-press for <b>Play, Move, Copy, Rename, Share, Delete</b> (Scoped Storage ready), &amp; <b>Info</b>.</td>
-  </tr>
-  <tr>
-    <td>🎛️ <b>Pro Video, Codec &amp; Audio</b></td>
-    <td><b>Aspect Ratio, Speed (0.25x–4.0x), Video Enhance</b> (<i>Vivid HDR, Cinema Crisp, Bright Boost</i>), <b>Resume Prompt, Seek Step, Orientation, Deinterlacing, Frame Skip, Subtitle Encoding, Equalizer Presets, OpenSL ES / AudioTrack, SPDIF, Audio Sync</b> &amp; <b>200% Volume Boost</b>.</td>
-  </tr>
-  <tr>
-    <td>🎨 <b>Material 3 Expressive Themes</b></td>
-    <td>Switch built-in themes (<i>Classic, Cartoon/Anime, Christmas</i>) or create, edit, and delete custom themes with corner radius &amp; outline controls.</td>
-  </tr>
-  <tr>
-    <td>🔄 <b>Auto GitHub &amp; Telegram Updates</b></td>
-    <td>Built-in release checker against GitHub Releases with in-app APK download/install and Telegram channel alerts.</td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack & Project Layout
+<details>
+<summary><b>🛠️ Architecture & Build Pipeline (Tap to Expand)</b></summary>
 
 ```text
-M-Player-Source/
-├── AndroidManifest.xml       # Scoped storage, FileProvider & orientation config
-├── build_apk.sh              # On-device ARM64 build (clang + aapt2 + javac + d8 + apksigner)
-├── jni/avp_native.c          # Native C/JNI bridge (libavpnative.so)
-├── lib/arm64-v8a/            # LibVLC + native ARM64 shared libraries
-├── src/com/mady/mplayer/     # Pure Java source (zero Kotlin)
-│   ├── MainActivity.java     # Folder & video browser, grid/list, docked file ops
-│   ├── PlayerActivity.java   # LibVLC player, HW/SW scaling, gestures, seek pop preview
-│   ├── StreamHubActivity.java# Stream & download UI + IPTV channel picker
-│   ├── StreamDownloadHelper.java # Multi-tier URL resolver & DownloadManager
-│   ├── SettingsActivity.java # Unified settings, dev card & updater
-│   └── ThemeManager.java     # Material 3 theming & custom theme builder
-├── res/                      # Expressive Material 3 layouts & vector/PNG assets
-├── assets/                   # Fonts (Waltograph / Disney) & license metadata
-└── screenshots/              # App UI showcase captures
+m-player/
+├── AndroidManifest.xml            # Build 6 (versionCode 18), Scoped Storage, FileProvider
+├── build_apk.sh                   # On-device ARM64 build (clang + aapt2 + javac + d8 + apksigner)
+├── jni/avp_native.c               # Native C/JNI bridge (libavpnative.so)
+├── lib/arm64-v8a/                 # LibVLC + native ARM64 shared libraries
+├── src/com/mady/mplayer/          # Pure Java source (zero Kotlin)
+│   ├── MainActivity.java          # Floating capsule browser, grid/list, docked file ops
+│   ├── PlayerActivity.java        # LibVLC + MediaCodec/SW auto-fallback, seek pop preview
+│   ├── StreamHubActivity.java     # Stream & download UI + IPTV channel picker
+│   ├── StreamDownloadHelper.java  # Multi-tier URL resolver & DownloadManager
+│   ├── SettingsActivity.java      # Unified settings & bottom GitHub-synced Dev card
+│   ├── UpdateChecker.java         # Bottom-sheet GitHub updater with APK size readout
+│   └── ThemeManager.java          # Material 3 theming & custom theme builder
+└── res/                           # Round integrated M-Play vector icon & adaptive layouts
 ```
-
----
-
-## 🔨 Building from Source
-
-Designed to compile **purely in Java + C/JNI** (zero Kotlin, zero Gradle overhead) using Android SDK build tools (`aapt2`, `javac`, `d8`, `apksigner`) and `aarch64-linux-android-clang`:
 
 ```bash
 bash build_apk.sh
 ```
 
----
-
-## 📥 Releases & Updates
-
-- **GitHub Releases:** [github.com/madh3swaran/M-Player/releases](https://github.com/madh3swaran/M-Player/releases)
-- **Telegram Updates Channel:** [Join Telegram](https://t.me/+P4u9eSIGmFoxZTk1)
+</details>
 
 ---
 
 <div align="center">
 
-### 👨‍💻 Designed & Crafted by **Mady**
+<a href="https://github.com/madh3swaran">
+  <img src="https://github.com/madh3swaran.png?size=110" width="76" style="border-radius: 50%;" alt="Mady" />
+</a>
+
+### Crafted by **Mady**
 
 [![GitHub](https://img.shields.io/badge/GitHub-madh3swaran-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madh3swaran)
-[![Telegram](https://img.shields.io/badge/Telegram-madh3swaran-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+P4u9eSIGmFoxZTk1)
+[![Telegram](https://img.shields.io/badge/Telegram-Updates%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+P4u9eSIGmFoxZTk1)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:172554,100:0B1221&height=100&section=footer" width="100%" alt="M Player Footer" />
 
 </div>
